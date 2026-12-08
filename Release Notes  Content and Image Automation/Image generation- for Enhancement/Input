@@ -1,0 +1,45 @@
+## 5. New Module / Enhancement Details (Filled Before Generating)
+- **Release Type:** `Enhancement` (Settings / Apps UI & Staff Permission Visibility)
+- **Release Badge Label:** `Enhancement`
+- **Module / Feature Name:** `Apps Page Search & Permission Indicators`
+- **Headline:** `Apps Page Search & Permission Indicators`
+- **Short Summary (1–2 lines):** `Settings is now Apps with a Search Apps bar, permission chips, and priority module ordering for Staff Login.`
+- **Key Highlights (2–3 short points):**
+  1. `[Search icon] Apps Hub & Search — Settings is now Apps with a Search Apps bar in the header.`
+  2. `[Shield/Lock icon] Permission Status Chips — Partial Access and Access Denied chips clearly show staff access.`
+  3. `[Layers/Sort icon] Priority Order & Submenus — Full and partial access modules appear first; restricted submenus show a lock.`
+- **UI Focus & Spotlight Area:**
+  - **Navigation Path / Where It Lives:** `Apps (formerly Settings) › Account Apps / Business Apps / Modules Apps`
+  - **Primary Screen / View to Show:** `Clean MioSalon Apps interface with royal-blue left icon rail, "Apps" header with a "Search Apps" search bar, 3 clean representative module cards (Package with Full Access and no chip sorted first, Expense Management with amber "Partial Access" chip, Plans & Billing with soft-red "Access Denied" chip), and a clean elevated inset card of the Point of Sale submenu sidebar showing permitted items without chips (Tax, Print Configuration) and restricted items with circular red lock icons (Invoice, Payment Method).`
+  - **What to Spotlight in UI:** `Spotlight the "Apps" title + "Search Apps" bar, Full Access module sorted first without a chip, amber "Partial Access" chip, soft-red "Access Denied" chip, and Point of Sale submenu lock icons in crisp MioSalon Blue (#0065FF) framing without raw red markup boxes or chat widgets.`
+- **Optional Bottom Callout / Path Strip:** `Available under: Apps (formerly Settings)  •  Automatic across Staff Login`
+- **Attached References:**
+  - **Style Reference / Design Tokens:** `MioSalon Design System Figma (node-id=46-550: https://www.figma.com/design/iF2ikYzdi9n6TJRxy3VcMz/MioSalon-Design-System?node-id=46-550&p=f) — brand blue #0065FF, soft blue #EAF2FF, primary text #343434, slate #64748B, crisp white SaaS cards`
+  - **Feature Screenshot 1:** `Screenshotes/image.png` *(Account Apps & Business Apps — Access Denied and Partial Access chips)*
+  - **Feature Screenshot 2:** `Screenshotes/image copy.png` *(Modules Apps — Package card with Full Access / no chip sorted first)*
+  - **Feature Screenshot 3:** `Screenshotes/image copy 2.png` *(Point of Sale submenu — circular red lock icons on restricted items, no chip on permitted items)*
+
+---
+
+## Source Release Notes (`Content for Release/Output Content/Apps Page Search & Permission Indicators.md`)
+
+**Title:** Apps Page Search & Permission Indicators
+**Category:** Enhancement
+**Summary:** Settings is now Apps with a new Search Apps bar, permission status indicators, and priority module ordering so staff quickly find what they can access.
+
+**Previous Functionality**
+- Previously, the page was titled **Settings**, lacked a header search bar, and did not sort modules or display permission indicators for Staff Login users.
+
+**What's New**
+- Renamed **Settings** to **Apps** to unify account preferences, business configurations, and integrations in one place.
+- Added a **Search Apps** bar in the header so users can quickly search and open modules.
+- Added **Partial Access** and **Access Denied** chips on modules to clearly show staff permission levels.
+- Sorted Staff Login modules by access priority—full access first, then partial access—and showed restricted submenus as disabled.
+
+**Note**
+- Modules with full access—and menus where Staff Login users have the associated permission—do not display a permission chip.
+- Within each Staff Login group, full-access modules appear first and partial-access modules next; restricted modules display **Access Denied**, and submenus without access show as **disabled**.
+- Module visibility and ordering automatically reflect each staff member's existing assigned permissions.
+
+**Action Required**
+- No action required. This update is automatically live across your MioSalon account.

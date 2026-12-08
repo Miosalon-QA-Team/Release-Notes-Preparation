@@ -1,0 +1,63 @@
+Module Rearrangement Details (Fill Before Generating)
+- Release Badge Label: [e.g., Navigation Update / Module Rearranged]
+- Module / Feature Name:
+- Headline:
+- Short Summary (1 line):
+- Rearrangement Type: [1-to-1 Move | Split (1-to-Many) | Merge (Many-to-1) | Rename + Move]
+- Old Place (Before):
+  - Old Navigation Path:
+  - What to Highlight in Old UI:
+- New Place (After):
+  - New Navigation Path:
+  - What to Highlight in New UI:
+- Optional Callout Note:
+- Attached References:
+  - Old Screenshot: [Place in Screenshotes/ folder]
+  - New Screenshot: [Place in Screenshotes/ folder]
+
+
+
+Release Notes:
+Product Management & Inventory Enhancements
+Overview
+Product management in MioSalon is now significantly enhanced and organized into three dedicated modules: Product Settings, Product Consumption, and Product Inventory. This update introduces dedicated workspaces for catalog setup, internal service consumption, and stock operations, along with dedicated staff permissions (Manage Product Consumption Level and Manage Product Stock) for tighter operational control.
+Previous Functionality
+Combined & Scattered Menus: Product settings, internal consumption tracking, and inventory operations were managed across scattered settings tabs.
+Separated Reports: Product stock and consumption reports were housed under the main Reports section, disconnected from daily inventory workflows.
+No Dedicated Permissions for Stock or Consumption: There were no independent permissions to isolate stock-in-hand adjustments or internal consumption level setup.
+Overlapping "Manage Product" Permission: Previously, enabling the Manage Product permission granted access to three separate areas at the same time: Product Settings, Product Consumption Level, and Product Stock. Because of this, salon owners could not give a staff member access to add or update products in settings without also giving them the ability to adjust stock quantities in hand or change consumption tracking rules.
+
+What's New
+Three Dedicated Product Modules:
+
+
+Product Settings: A focused module to add and manage retail and service products, pricing, units of measurement, and categories.
+Product Consumption: A dedicated workspace to configure internal product consumption (Store Level vs. Staff Level, Auto vs. Manual), assign service products to staff members, and review staff usage logs.
+Product Inventory: A comprehensive inventory hub to manage suppliers, purchase orders, inter-branch stock transfers, and stock reconciliations.
+Dedicated Stock Control (Product Inventory):
+
+
+Stock-in-hand adjustments are now housed in a dedicated Stock Control menu within Product Inventory, featuring dedicated quantity controls and audit logs.
+New & Refined Staff Permissions:
+
+
+Manage Product (Updated Scope) : This permission now strictly controls access to the Product Settings module (adding, editing, and deleting products). It no longer grants access to consumption settings or stock adjustments.
+New: Manage Product Consumption Level : A dedicated permission granting access to configure salon consumption rules (Store Level vs. Staff Level, Auto vs. Manual consumption).
+New: Manage Product Stock : A dedicated permission granting access to view and adjust stock in hand within the Stock Control menu.
+
+Contextual In-Module Reports:
+
+
+Product Inventory Reports: Reports including Stock Movement Log, Product Stock Level Report, Product Inward Report, and Product Outward Report are now housed directly inside the Product Inventory module under a dedicated Reports tab.
+Product Consumption Reports: Consumption usage analytics are now accessible directly within the Product Consumption module.
+Dedicated "Get Started" Pages:
+
+
+Each new module includes a standardized Get Started page providing an operational overview of the feature set, workflows, and best practices.
+
+Note
+With this update, salon administrators have complete flexibility to delegate product duties securely:
+Catalog Managers can be given Manage Product without access to stock-in-hand numbers or consumption rules.
+Operations & Floor Managers can be given Manage Product Consumption Level and Assign Product to handle staff back-bar usage.
+Inventory & Stock Managers can be given Manage Product Stock, Purchase Orders, and Stock Transfers to handle procurement and stock counts without catalog editing powers.
+👉 Action Required: Administrators should review staff roles under Settings > Staff Roles & Permissions to ensure team members have the appropriate permissions assigned.

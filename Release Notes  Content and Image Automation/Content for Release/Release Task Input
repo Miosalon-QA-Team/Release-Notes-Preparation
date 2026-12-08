@@ -1,0 +1,69 @@
+# Input: Release Task Details (Fill Before Running)
+
+> Edit **only the fields below** for each release note task. Keep the master `Prompt` file untouched. Not all fields are mandatory—blank fields will be alerted during the Input Review check before content generation.
+
+- **Task / Feature / Bug Description:** 
+- **Module / Area:** 
+- **Category Hint:** 
+- **Key Business Rules:** 
+- **Edge Cases:** 
+- **Staff Permissions Changes:** 
+- **Action / Settings Path:** 
+- **Attached Screenshot(s):** 
+- **Help Documentation (<Module / Feature Name>):** 
+- **Support Articles URL:** 
+
+---
+
+## Field Reference Guide (Examples Only — Do Not Treat as Task Input)
+
+- **Task / Feature / Bug Description:** Paste Jira ticket, developer notes, or plain summary of what changed.
+- **Module / Area:** e.g., `Appointments`, `POS & Checkout`, `Product & Inventory`, `Staff & Commissions`, `Reports`, `Settings`.
+- **Category Hint:** `Bug` | `Enhancement` | `New Feature` | `Auto-detect` (leave blank to auto-detect).
+- **Key Business Rules:** e.g., Revenue calculated by completion date; applies only to new invoices; existing reports remain unchanged.
+- **Edge Cases:** e.g., Future bookings, no-shows, and cancellations are excluded; multi-branch or split-payment handling.
+- **Staff Permissions Changes:** e.g., Admin-only toggle; visible only to Salon Owners and Branch Managers; requires role permission.
+- **Action / Settings Path:** e.g., `Enable under Settings > ...` OR `None`.
+- **Attached Screenshot(s):** Attach UI screenshot(s) or list file names from `Screenshot/` if available.
+- **Help Documentation (<Module / Feature Name>):** e.g., `Product & Inventory`, `Reports & Analytics`, `POS & Checkout` — leave blank to auto-match from `Module / Area`.
+- **Support Articles URL:** Paste the full MioSalon help/support article URL (e.g., `https://support.miosalon.com/...`) to hyperlink `<Module / Feature Name> help documentation` in the closing line; leave blank for plain text.
+
+
+=================================
+
+Hi Team,
+
+We are pleased to announce the latest enhancements to the Settings Modules in MioSalon as part of our ongoing migration to React JS.
+
+Along with the migration, we have introduced the following UI and usability improvements to provide better visibility and accessibility management for Staff Login users.
+
+1. Permission Status Indicators
+We have introduced permission status chips across the Settings modules to help users easily identify their access permissions.
+
+Full Access: No permission chip will be displayed for modules with full access.
+
+Partial Access: A "Partial Access" chip will be displayed for modules with partial permissions.
+
+Access Denied: An "Access Denied" chip will be displayed for modules where access is restricted.
+
+2. Apps Search Option
+We have introduced a new Search Apps option in the Settings page header, allowing users to quickly search and navigate to the required Settings modules.
+
+3. Settings Page Content Update
+The Settings page heading and content have been updated from Settings to Apps, providing a more unified experience for managing account preferences, business configurations, and integrations.
+
+4. Staff Login – Module Display Based on Permissions
+The module display order in Staff Login has been enhanced based on the user's assigned permissions:
+
+First Priority: Modules with full access will be displayed at the beginning of their respective groups.
+
+Second Priority: Modules with partial access will be displayed after the full-access modules.
+
+Modules with access restrictions will display the appropriate "Access Denied" indicator. and each module Sub meanu also shown the chip for if the meanu dont have the any access permission it will show disabled and if the user have full access in that specific menu then it will show the enable chip. if the manu have the permission we are not shown the Access Denied chip
+
+
+
+
+These improvements make it easier for staff users to identify available modules and understand their access permissions.
+
+Note: This enhancement is part of the Settings Modules React JS migration, along with the above UI and usability improvements.
